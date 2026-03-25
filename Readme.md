@@ -131,8 +131,8 @@ The data is stored in JSON format locally:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/product-api-clean-architecture.git
-cd product-api-clean-architecture
+git clone https://github.com/leoerickp/node-web-app-clean-architecture.git
+cd node-web-app-clean-architecture
 ```
 
 ### 2. Install dependencies
@@ -160,7 +160,7 @@ copy .template.env .env
 ### 4. Run the project
 
 ```bash
-npm run start:dev
+npm run dev
 ```
 
 ---
